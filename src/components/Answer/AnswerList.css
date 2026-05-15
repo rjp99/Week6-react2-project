@@ -1,0 +1,72 @@
+.alist-card {
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+  background-color: var(--card-bg);
+}
+
+.alist-title {
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.alist-vote-btn {
+  border-radius: 8px;
+  border: 2px solid var(--border-color);
+  font-size: 1rem;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
+
+.alist-vote-btn-up {
+  padding: 0.3rem 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.alist-vote-btn-down {
+  padding: 0.3rem 0.5rem;
+  margin-top: 0.4rem;
+}
+
+.alist-vote-count {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0.25rem 0;
+}
+
+.alist-content {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+.alist-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.alist-meta-icon {
+  font-size: 0.8rem;
+}
+
+.alist-author {
+  color: var(--primary-color);
+}
+
+.alist-answer-card {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.alist-answer-card-even {
+  background-color: var(--card-bg);
+}
+
+.alist-answer-card-odd {
+  background-color: var(--bg-secondary);
+}
+
+.alist-no-answers {
+  color: var(--text-muted);
+}
